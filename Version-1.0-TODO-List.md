@@ -1,5 +1,5 @@
 We are soliciting comments and feedback on this pre-release draft. 
-A summary of the todo-list is recorded here:
+A summary of the current todo-list is recorded here:
 
 * Chapter 1
   * Section 1.1: Add one or two references documenting the value
