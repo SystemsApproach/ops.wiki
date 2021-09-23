@@ -24,7 +24,7 @@ A summary of the todo-list is recorded here:
     how to deal with it. (Maybe as a Sidebar.)
 
 * Chapter 5
-   * Section 5.1: Write "Web Farmeworks" Sidebar.
+   * Section 5.1: Write "Web Frameworks" Sidebar.
 
    * Section 5.1: A detailed example from Aether would be helpful in
      motivating the need for fine-grain access control, showing fields
