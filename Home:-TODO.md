@@ -33,8 +33,6 @@ Chapter 5
 
 * Section 5.2/Models & State: Say more about Migration and Versioning. Tie back to Section 4.5.
 
-* Section 5.2/Identify Management: Say more about OPF.
-
 * Section 5.2/Secure Communication: Say more about secure
   communication.
 
