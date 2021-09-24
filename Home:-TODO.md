@@ -38,8 +38,9 @@ here:
   * Section 5.2/Secure Communication: Say more about secure
     communication.
 
-  * Section 5.3: Sketch the data model for Aether's connectivity
-    service as a way of illustrating the value of Runtime Control.
+  * Section 5.4: Add a concluding section, *Revisiting GitOps*, which
+    returns to the issue of control vs configuration state, using 
+    specifics from the connectivity service as an example.
 
 * Chapter 7: Add a chapter on Standard Operation Procedures 
 
