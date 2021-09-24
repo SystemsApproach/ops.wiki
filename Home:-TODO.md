@@ -42,5 +42,7 @@ Chapter 5
   returns to the issue of control vs configuration state, using 
   specifics from the connectivity service as an example.
 
-Chapter 7: Add a chapter on Standard Operation Procedures 
+Chapter 6: Not yet started
+
+Chapter 7: Eventually add a chapter on Standard Operation Procedures 
 
