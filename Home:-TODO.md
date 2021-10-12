@@ -36,6 +36,8 @@ Chapter 5
 * Section 5.2/Secure Communication: Say more about secure
   communication.
 
+* Section 5.3/QoS Profiles: Say more about Slices (Runtime Control --> Lifecycle Management)
+
 * Section 5.4: Add a concluding section, *Revisiting GitOps*, which
   returns to the issue of control vs configuration state, using 
   specifics from the connectivity service as an example.
