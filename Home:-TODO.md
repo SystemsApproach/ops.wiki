@@ -42,7 +42,12 @@ Chapter 5
   returns to the issue of control vs configuration state, using 
   specifics from the connectivity service as an example.
 
-Chapter 6: Not yet started
+Chapter 6
+* Section 6.1/Prometheus: Include an example Prometheus Exporter
+
+* Section 6.1/Grafana: Include an example Prometheus Query (Panel)
+
+* Section 6.1/Alerts: Include an example Prometheus Rule (Alert).
 
 Chapter 7: Eventually add a chapter on Standard Operation Procedures 
 
