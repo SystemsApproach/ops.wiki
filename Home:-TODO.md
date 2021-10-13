@@ -43,7 +43,9 @@ Chapter 5
   specifics from the connectivity service as an example.
 
 Chapter 6
-* Section 6.1/Prometheus: Include an example Prometheus Exporter
+* Section 6.1: Include example screenshots throughout.
+
+* Section 6.1/Prometheus: Include an example Prometheus Exporter code snippet
 
 * Section 6.1/Grafana: Include an example Prometheus Query (Panel)
 
