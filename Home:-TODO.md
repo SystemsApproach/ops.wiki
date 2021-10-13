@@ -51,5 +51,7 @@ Chapter 6
 
 * Section 6.1/Alerts: Include an example Prometheus Rule (Alert).
 
+* Section 6.1: Explain how Grafana is linked to ElasticSearch (here or in 6.2).
+
 Chapter 7: Eventually add a chapter on Standard Operation Procedures 
 
