@@ -30,7 +30,7 @@ Chapter 5
    in a YAML file, some of which can be accessed by Principal A
    and some of which can be accessed by Principal B.
 
-* Section 5.2/Secure Communication: Say more about how certificates are managed.
+* Section 5.2/Secure Communication: Say more about how secrets are managed.
 
 Chapter 6
 * Section 6.1: Include example screenshots throughout.
