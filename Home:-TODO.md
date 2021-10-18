@@ -28,8 +28,7 @@ Chapter 5
 * Section 5.1: A detailed example from Aether would be helpful in
    motivating the need for fine-grain access control, showing fields
    in a YAML file, some of which can be accessed by Principal A
-   and some of which can be accessed by Principal B. Maybe this
-   example works: https://gerrit.opencord.org/plugins/gitiles/aether-pod-configs/+/refs/heads/master/production/acc-gcp1/app_values/omec-control-plane.yml#20
+   and some of which can be accessed by Principal B.
 
 * Section 5.2/Secure Communication: Say more about how certificates are managed.
 
