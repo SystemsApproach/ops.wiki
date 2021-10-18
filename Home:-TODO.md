@@ -31,8 +31,6 @@ Chapter 5
    and some of which can be accessed by Principal B. Maybe this
    example works: https://gerrit.opencord.org/plugins/gitiles/aether-pod-configs/+/refs/heads/master/production/acc-gcp1/app_values/omec-control-plane.yml#20
 
-* Section 5.2/Models & State: Say more about Migration and Versioning. Tie back to Section 4.5.
-
 * Section 5.2/Secure Communication: Say more about how certificates are managed.
 
 Chapter 6
