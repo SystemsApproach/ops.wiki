@@ -33,7 +33,7 @@ Chapter 5
 * Section 5.2/Secure Communication: Say more about how secrets are managed.
 
 Chapter 6
-* Section 6.1: Include example screenshots throughout.
+* Include example screenshots throughout.
 
 * Section 6.1/Prometheus: Include an example Prometheus Exporter code snippet
 
