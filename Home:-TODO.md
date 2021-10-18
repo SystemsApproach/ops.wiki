@@ -25,7 +25,7 @@ Chapter 4
   how to deal with it. (Maybe as a Sidebar.)
 
 Chapter 5
- * Section 5.1: A detailed example from Aether would be helpful in
+* Section 5.1: A detailed example from Aether would be helpful in
    motivating the need for fine-grain access control, showing fields
    in a YAML file, some of which can be accessed by Principal A
    and some of which can be accessed by Principal B. Maybe this
@@ -33,10 +33,7 @@ Chapter 5
 
 * Section 5.2/Models & State: Say more about Migration and Versioning. Tie back to Section 4.5.
 
-* Section 5.2/Secure Communication: Say more about secure
-  communication.
-
-* Section 5.3/QoS Profiles: Say more about Slices (Runtime Control --> Lifecycle Management)
+* Section 5.2/Secure Communication: Say more about how certificates are managed.
 
 Chapter 6
 * Section 6.1: Include example screenshots throughout.
