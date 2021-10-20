@@ -10,11 +10,8 @@ Chapter 4
   what happen “externally” (e.g., trigger Jenkins), and explain why
   tasks are not all internal in practice (although they could be).
 
-* Section 4.3.2: A simple state diagram would be helpful.
-
-* Section 4.3.2:  Walk through one or two illustrative examples of
-  Jenkins jobs. Highlight failures, but also show the end result 
-  that gets published.
+* Section 4.3.2: Report how many Jenkins jobs there are for Aether 
+  and give an illustrative example or two. (Categorize, if possible.)
    
 * Section 4.4: Talk about the load Fleet can put on a repo and
   how to deal with it. (Maybe as a Sidebar.)
@@ -31,7 +28,7 @@ Chapter 6
 
 * Section 6.1.3: Include an example Prometheus Rule used in an Alert
 
-* Section 6.2: Explain how Grafana is linked to ElasticSearch
+* Section 6.2: Explain how ElasticSearch integrates into Grafana
 
 Chapter 7: Eventually add a chapter on Standard Operation Procedures 
 
