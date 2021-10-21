@@ -2,6 +2,12 @@ Welcome to the ops wiki! We are soliciting comments and feedback on
 this pre-release draft. A summary of the current todo-list is recorded 
 here:
 
+Chapter 2
+* Section 2.2: Discussion of stakeholders needs to say something about
+  service providers (perhaps in a sidebar), which has implications how
+  enterprises specify what edge apps to run. (Related to edge app bullet
+  in Chapter 5.)
+
 Chapter 4
 * Section 4.3.1: Add an illustrative example or two. 
   Highlight the scope of a given patch set and the corresponding
@@ -18,6 +24,11 @@ Chapter 4
 
 Chapter 5
 * Section 5.2.6: Explain how secrets are managed.
+
+* Section 5.3: Need to talk about how edge apps are modeled
+  (perhaps in its own subsection), and lifecycle managed.
+  (Related to stakeholder bullet in Chapter 2.)
+  
 
 Chapter 6
 * Include example screenshots throughout.
