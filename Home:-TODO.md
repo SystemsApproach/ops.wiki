@@ -2,10 +2,14 @@ Welcome to the ops wiki! We are soliciting comments and feedback on
 this pre-release draft. A summary of the current todo-list is recorded 
 here:
 
+Chapter 2
+* New Section: Describe various approaches to on-boarding 3rd-party
+  edge applications. Touches on multi-cloud.
+
 Chapter 3
-* New Section: Overview possibility (and implications) of inserting
-  a VM layer between Kubernetes and bare-metal on edges. (Related to
-  edge apps bullet in Chapter 5.)
+* Section 5.1: Discuss implications of inserting a VM layer between 
+  Kubernetes and bare-metal on edges. (Related to edge apps bullet in
+  Chapter 2.)
 
 Chapter 4
 * Section 4.3.1: Add an illustrative example or two. 
@@ -21,6 +25,9 @@ Chapter 4
 * Section 4.4: Talk about the load Fleet can put on a repo and
   how to deal with it. (Maybe as a Sidebar.)
 
+* Section 4.4: Discuss implications of putting resource bounds on
+  application deployments. (Related to edge apps bullet in Chapter 2.)
+
 Chapter 5
 * Section 5.2.6: Explain how secrets are managed.
 
@@ -28,12 +35,14 @@ Chapter 5
   another possible service to model, either separately or 
   as an extension of the connectivity service. (Maybe as a sidebar.)
 
-* New Section: Need to talk about how edge apps are modeled,
-  and tie it back to stakeholders (ch2) lifecycle management (ch4).
-  (Related to VM bullet in Chapter 3.)
+* Section 5.3: Discuss implications of how edge apps are modeled. 
+  (Related to edge apps bullet in Chapter 2.)
 
 Chapter 6
 * Include example screenshots throughout.
+
+* Emphasize implications of monitoring/logging for edge apps.
+  (Related to edge apps bullet in Chapter 2.)
 
 * Section 6.1.1: Include an example Prometheus Exporter cod snippet
 
