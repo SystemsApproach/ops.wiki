@@ -24,6 +24,10 @@ Chapter 4
 Chapter 5
 * Section 5.2.6: Explain how secrets are managed.
 
+* Section 5.3: Introduce verified closed-loop control as 
+  another possible service to model, either separately or 
+  as an extension of the connectivity service. (Maybe as a sidebar.)
+
 * New Section: Need to talk about how edge apps are modeled,
   and tie it back to stakeholders (ch2) lifecycle management (ch4).
   (Related to VM bullet in Chapter 3.)
