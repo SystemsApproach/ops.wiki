@@ -4,7 +4,8 @@ here:
 
 Chapter 2
 * New Section: Describe various approaches to on-boarding 3rd-party
-  edge applications. Touches on multi-cloud.
+  edge applications, including the challenge of dealing with a 
+  multi-cloud environment.
 
 Chapter 3
 * Section 5.1: Discuss implications of inserting a VM layer between 
