@@ -2,11 +2,10 @@ Welcome to the ops wiki! We are soliciting comments and feedback on
 this pre-release draft. A summary of the current todo-list is recorded 
 here:
 
-Chapter 2
-* Section 2.2: Discussion of stakeholders needs to say something about
-  service providers (perhaps in a sidebar), which has implications how
-  enterprises specify what edge apps to run. (Related to edge app bullet
-  in Chapter 5.)
+Chapter 3
+* New Section: Overview possibility (and implications) of inserting
+  a VM layer between Kubernetes and bare-metal on edges. (Related to
+  edge apps bullet in Chapter 5.)
 
 Chapter 4
 * Section 4.3.1: Add an illustrative example or two. 
@@ -25,10 +24,9 @@ Chapter 4
 Chapter 5
 * Section 5.2.6: Explain how secrets are managed.
 
-* Section 5.3: Need to talk about how edge apps are modeled
-  (perhaps in its own subsection), and lifecycle managed.
-  (Related to stakeholder bullet in Chapter 2.)
-  
+* New Section: Need to talk about how edge apps are modeled,
+  and tie it back to stakeholders (ch2) lifecycle management (ch4).
+  (Related to VM bullet in Chapter 3.)
 
 Chapter 6
 * Include example screenshots throughout.
