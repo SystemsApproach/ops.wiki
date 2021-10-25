@@ -3,7 +3,7 @@ this pre-release draft. A summary of the current todo-list is recorded
 here:
 
 Chapter 2
-* New Section: Describe various approaches to on-boarding 3rd-party
+* Section 5.2: Describe various approaches to on-boarding 3rd-party
   edge applications. **(Draft Complete)**
 
 Chapter 3
