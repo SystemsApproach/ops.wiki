@@ -37,9 +37,6 @@ Chapter 5
   another possible service to model, either separately or 
   as an extension of the connectivity service. (Maybe as a sidebar.)
 
-* Section 5.3: Discuss implications of how edge apps are modeled. 
-  (Related to edge apps bullet in Chapter 2.)
-
 Chapter 6
 * Include example screenshots throughout.
 
