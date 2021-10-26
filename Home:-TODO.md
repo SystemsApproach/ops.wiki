@@ -10,7 +10,7 @@ Chapter 2
 Chapter 3
 * Section 3.1: Discuss implications of inserting a VM layer between 
   Kubernetes and bare-metal on edges. (Related to edge apps bullet in
-  Chapter 2.) **(Draft Complete(**
+  Chapter 2.) **(Draft Complete)**
 
 Chapter 4
 * Section 4.3.1: Add an illustrative example or two. 
