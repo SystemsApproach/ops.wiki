@@ -3,7 +3,7 @@ this pre-release draft. A summary of the current todo-list is recorded
 here:
 
 Chapter 2
-* New Section 2.3: Describe various approaches to on-boarding 3rd-party
+* New Section 2.3: Describe approaches to on-boarding 3rd-party
   edge applications. **(Draft Complete)**
 * Add a sidebar on PaaS
 
