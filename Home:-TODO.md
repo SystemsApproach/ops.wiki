@@ -3,14 +3,14 @@ this pre-release draft. A summary of the current todo-list is recorded
 here:
 
 Chapter 2
-* Section 2.2: Describe various approaches to on-boarding 3rd-party
+* New Section 2.3: Describe various approaches to on-boarding 3rd-party
   edge applications. **(Draft Complete)**
 * Add a sidebar on PaaS
 
 Chapter 3
 * Section 3.1: Discuss implications of inserting a VM layer between 
   Kubernetes and bare-metal on edges. (Related to edge apps bullet in
-  Chapter 2.)
+  Chapter 2.) **(Draft Complete(**
 
 Chapter 4
 * Section 4.3.1: Add an illustrative example or two. 
