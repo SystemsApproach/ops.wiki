@@ -28,6 +28,7 @@ Chapter 4
 
 * Section 4.4: Discuss implications of putting resource bounds on
   application deployments. (Related to edge apps bullet in Chapter 2.)
+  **(Draft Complete)**
 
 Chapter 5
 * Section 5.2.6: Explain how secrets are managed.
