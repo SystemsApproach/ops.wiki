@@ -1,16 +1,22 @@
 Welcome to the ops wiki! We are soliciting comments and feedback on 
 this pre-release draft. A summary of the current todo-list is recorded 
-here:
+here.
+
+Meta-Issues
+* Should we add a chapter on Standard Operation Procedures?
+
+* Should we add a chapter (or appendix) describing Kubernetes
+  in more detail, since so much hinges on its capabilities?
+
+* What is the right way to deal with question of on-boarding
+  3rd-party edge apps (which also relates to multi-cloud), as
+  currently noted in Section 2.3?
 
 Chapter 2
-* New Section 2.3: Describe approaches to on-boarding 3rd-party
-  edge applications. **(Draft Complete)**
 * Add a sidebar on PaaS
 
 Chapter 3
-* Section 3.1: Discuss implications of inserting a VM layer between 
-  Kubernetes and bare-metal on edges. (Related to edge apps bullet in
-  Chapter 2.) **(Draft Complete)**
+* Section 3.3: Expand on "Platform" discussion.
 
 Chapter 4
 * Section 4.3.1: Add an illustrative example or two. 
@@ -25,10 +31,6 @@ Chapter 4
    
 * Section 4.4: Talk about the load Fleet can put on a repo and
   how to deal with it. (Maybe as a Sidebar.)
-
-* Section 4.4: Discuss implications of putting resource bounds on
-  application deployments. (Related to edge apps bullet in Chapter 2.)
-  **(Draft Complete)**
 
 Chapter 5
 * Section 5.2.6: Explain how secrets are managed.
@@ -50,6 +52,3 @@ Chapter 6
 * Section 6.1.3: Include an example Prometheus Rule used in an Alert
 
 * Section 6.2: Explain how ElasticSearch integrates into Grafana
-
-Chapter 7: Eventually add a chapter on Standard Operation Procedures 
-
