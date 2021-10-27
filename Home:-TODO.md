@@ -16,7 +16,9 @@ Chapter 2
 * Add a sidebar on PaaS
 
 Chapter 3
-* Section 3.3: Expand on "Platform" discussion.
+* Section 3.1.4: Possibly give more details about provisioning VMs.
+
+* Section 3.3: Expand on "Platform" discussion (related to PaaS issue).
 
 Chapter 4
 * Section 4.3.1: Add an illustrative example or two. 
