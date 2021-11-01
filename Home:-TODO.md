@@ -12,6 +12,9 @@ Meta-Issues
   3rd-party edge apps (which also relates to multi-cloud),
   beyond what's current covered in Section 2.3?
 
+* Adopt a design feature that highlights the best practices
+  and design principles.
+
 Chapter 2
 * Add a sidebar on PaaS
 
