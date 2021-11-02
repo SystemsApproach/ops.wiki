@@ -8,6 +8,10 @@ Meta-Issues
 * Should we add a chapter (or appendix) describing Kubernetes
   in more detail, since so much hinges on its capabilities?
 
+* Should we add a section (or chapter) on security issues, 
+  perhaps focused more on who is responsible for what than 
+  just describing another set of mechanisms?
+
 * What is the right way to deal with question of on-boarding
   3rd-party edge apps (which also relates to multi-cloud),
   beyond what's current covered in Section 2.3?
@@ -17,8 +21,6 @@ Meta-Issues
 
 Chapter 3
 * Section 3.1.4: Possibly give more details about provisioning VMs.
-
-* Section 3.3: Expand on "Platform" discussion (related to PaaS issue).
 
 Chapter 4
 * Section 4.3.1: Add an illustrative example or two. 
