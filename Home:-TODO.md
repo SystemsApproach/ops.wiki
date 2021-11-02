@@ -15,6 +15,9 @@ Meta-Issues
 * Adopt a design feature that highlights the best practices
   and design principles.
 
+* Connect the dots between PaaS sidebar, Platform discussion (sec 3.3)
+  and API sidebar (sec 5.3).
+
 Chapter 2
 * Add a sidebar on PaaS
 
