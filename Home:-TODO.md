@@ -10,7 +10,7 @@ Meta-Issues
 
 * Should we add a section (or chapter) on security issues, 
   perhaps focused more on who is responsible for what than 
-  just describing another set of mechanisms?
+  on describing another set of mechanisms?
 
 * What is the right way to deal with question of on-boarding
   3rd-party edge apps (which also relates to multi-cloud),
@@ -38,12 +38,11 @@ Chapter 6
 * Include example screenshots throughout.
 
 * Emphasize implications of monitoring/logging for edge apps.
-  (Related to edge apps bullet in Chapter 2.)
 
-* Section 6.1.1: Include an example Prometheus Exporter cod snippet
+* Section 6.1.1: Include an example Prometheus Exporter.
 
-* Section 6.1.2: Include an example Prometheus Query used in a Panel
+* Section 6.1.2: Include an example Prometheus Query used in a Panel.
 
-* Section 6.1.3: Include an example Prometheus Rule used in an Alert
+* Section 6.1.3: Include an example Prometheus Rule used in an Alert.
 
 * Section 6.2: Explain how ElasticSearch integrates into Grafana
