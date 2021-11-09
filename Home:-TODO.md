@@ -22,10 +22,6 @@ Meta-Issues
 Chapter 3
 * Section 3.1.4: Possibly give more details about provisioning VMs.
 
-Chapter 4
-* Section 4.6: Add examples of "external sources" of config data
-  (e.g., SAS).
-
 Chapter 5
 * Section 5.2.6: Explain how secrets are managed.
 
