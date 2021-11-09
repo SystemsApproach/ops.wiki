@@ -24,9 +24,6 @@ Chapter 3
 
 Chapter 4
 * Section 4.3.2: Include an example Groovy pipeline.
-   
-* Section 4.4: Talk about the load Fleet can put on a repo and
-  how to deal with it. (Maybe as a Sidebar.)
 
 * Section 4.6: Add examples of "external sources" of config data
   (e.g., SAS).
