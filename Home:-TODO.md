@@ -23,8 +23,6 @@ Chapter 3
 * Section 3.1.4: Possibly give more details about provisioning VMs.
 
 Chapter 4
-* Section 4.3.2: Include an example Groovy pipeline.
-
 * Section 4.6: Add examples of "external sources" of config data
   (e.g., SAS).
 
