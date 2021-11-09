@@ -23,15 +23,7 @@ Chapter 3
 * Section 3.1.4: Possibly give more details about provisioning VMs.
 
 Chapter 4
-* Section 4.3.1: Add an illustrative example or two. 
-  Highlight the scope of a given patch set and the corresponding
-  scope of what gets triggered. Also call out what tasks happen
-  “internally” to the repo  (e.g., CLA test, code review) and tasks
-  what happen “externally” (e.g., trigger Jenkins), and explain why
-  tasks are not all internal in practice (although they could be).
-
-* Section 4.3.2: Report how many Jenkins jobs there are for Aether 
-  and give an illustrative example or two. (Categorize, if possible.)
+* Section 4.3.2: Include an example Groovy pipeline.
    
 * Section 4.4: Talk about the load Fleet can put on a repo and
   how to deal with it. (Maybe as a Sidebar.)
