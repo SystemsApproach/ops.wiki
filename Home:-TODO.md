@@ -3,7 +3,7 @@ this pre-release draft. A summary of the current todo-list is recorded
 here.
 
 Meta-Issues
-* Should we add a chapter on Standard Operation Procedures?
+* Should we add a chapter on Standard Operating Procedures?
 
 * Should we add a chapter (or appendix) describing Kubernetes
   in more detail, since so much hinges on its capabilities?
