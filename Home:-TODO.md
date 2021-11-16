@@ -26,6 +26,4 @@ Chapter 5
 * Section 5.2.6: Explain how secrets are managed.
 
 Chapter 6
-* Section 6.1.1: Include an example PrometheusExporter and ServiceMonitor.
-
 * Section 6.2: Explain how ElasticSearch integrates into Grafana.
