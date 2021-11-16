@@ -26,4 +26,6 @@ Chapter 5
 * Section 5.2.6: Explain how secrets are managed.
 
 Chapter 6
+* Section 6.1.1: Explain how Prometheus learns about the available Exporters.
+
 * Section 6.2: Explain how ElasticSearch integrates into Grafana.
