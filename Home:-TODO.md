@@ -26,14 +26,8 @@ Chapter 5
 * Section 5.2.6: Explain how secrets are managed.
 
 Chapter 6
-* Include example screenshots throughout.
-
-* Emphasize implications of monitoring/logging for edge apps.
-
 * Section 6.1.1: Include an example Prometheus Exporter.
 
 * Section 6.1.2: Include an example Prometheus Query used in a Panel.
-
-* Section 6.1.3: Include an example Prometheus Rule used in an Alert.
 
 * Section 6.2: Explain how ElasticSearch integrates into Grafana
