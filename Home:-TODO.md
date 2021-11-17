@@ -22,10 +22,12 @@ Meta-Issues
 Chapter 3
 * Section 3.1.4: Possibly give more details about provisioning VMs.
 
-Chapter 5
-* Section 5.2.6: Explain how secrets are managed.
+Chapter 4
+* Explain how secrets are managed, possibly as a separate section.
 
 Chapter 6
 * Section 6.1.1: Explain how Prometheus learns about the available Exporters.
 
 * Section 6.2: Explain how ElasticSearch integrates into Grafana.
+
+* Section 6.2: Include a Kibana screenshot and an example usage scenario.
