@@ -20,7 +20,7 @@ Meta-Issues
   VMs?
 
 * Should we adopt a design feature that highlights the best 
-  practices and design principles.
+  practices and design principles?
 
 Chapter 6
 * Section 6.2: Explain how ElasticSearch integrates into Grafana.
