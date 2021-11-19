@@ -2,7 +2,9 @@ Welcome to the ops wiki! We are soliciting comments and feedback on
 this pre-release draft. A summary of the current todo-list is recorded 
 here.
 
-Meta-Issues
+All known "holes" are filled and we are now considering topics that
+would benefit from more attention.
+
 * Should we add a chapter on Standard Operating Procedures?
 
 * Should we add a chapter (or appendix) describing Kubernetes
@@ -21,6 +23,3 @@ Meta-Issues
 
 * Should we adopt a design feature that highlights the best 
   practices and design principles?
-
-Chapter 6
-* Section 6.2: Explain how ElasticSearch integrates into Grafana.
