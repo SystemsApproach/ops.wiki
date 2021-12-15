@@ -24,5 +24,8 @@ would benefit from more attention.
 * An example Keycloak or OPA spec (or both) would be helpful
   in Section 5.2.3.
 
+* Should we update the models in 5.3 to represent the latest?
+  (Probably not necessary since even dated models are illustrative.)
+
 * Should we adopt a design feature that highlights the best 
   practices and design principles?
