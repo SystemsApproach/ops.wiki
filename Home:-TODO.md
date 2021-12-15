@@ -21,5 +21,8 @@ would benefit from more attention.
 * Does Section 3.1.4 give sufficient details about provisioning
   VMs?
 
+* An example Keycloak or OPA spec (or both) would be helpful
+  in Section 5.2.3.
+
 * Should we adopt a design feature that highlights the best 
   practices and design principles?
