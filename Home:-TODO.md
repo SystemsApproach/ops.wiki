@@ -27,5 +27,8 @@ would benefit from more attention.
 * Should we update the models in 5.3 to represent the latest?
   (Probably not necessary since even dated models are illustrative.)
 
+* Is there a better example integrated Runtime dashboard (Section 6.3)
+  to show? Is there more to say about the implementation?
+
 * Should we adopt a design feature that highlights the best 
   practices and design principles?
